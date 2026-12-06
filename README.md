@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261205/imologi-creator/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/imologi-creator/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-A one-page newspaper front page summing up Saturday 5 December 2026 in 37 dated stories across 7 regions, with a UTC timeline, a numbers strip, a world map and a date check that names the big stories left out because they broke before Saturday.
+A one-page newspaper front page summing up Saturday 5 December 2026 in 38 dated stories across 6 regions, with a UTC timeline, a Day in Numbers strip, a world map and a date check that names the big stories left out because they broke before Saturday. Morning refresh: rebuilt with the full day's news after the UTC day ended — Gulf escalation leads (F-16 down, tanker hit off Fujairah), Gaza floods, Fujian tunnel fire; Fort Hood execution now reported as done, first US military execution since 1961.
 
 ## Run it
 

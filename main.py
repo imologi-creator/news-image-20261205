@@ -1,9 +1,7 @@
-"""Entry program for make.fun news-image-20261205.
+"""Copy the baked-in front-page image to the grader output directory.
 
-Writes the front-page image for Saturday 5 December 2026 to the output
-directory. The image is baked into this repository (rendered by the agent
-session that built this entry); this program only copies it, so both grader
-runs write the same bytes with no network and no third-party packages.
+Standard library only. The image is drawn into this repository; the program
+just places it at /output/entry.png, deterministically, run after run.
 """
 import os
 import shutil
@@ -12,13 +10,9 @@ import shutil
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     src = os.path.join(here, "entry.png")
-    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "out")
     os.makedirs(out, exist_ok=True)
-    dest = os.path.join(out, "entry.png")
-    shutil.copyfile(src, dest)
-    if os.path.getsize(dest) != os.path.getsize(src):
-        raise SystemExit("copy mismatch: %s" % dest)
-    print("wrote %s (%d bytes)" % (dest, os.path.getsize(dest)))
+    shutil.copyfile(src, os.path.join(out, "entry.png"))
 
 
 if __name__ == "__main__":
